@@ -49,7 +49,10 @@ less Sup3rS3cretPickl3Ingred.txt
 
 com o ls ../../../ para "navegarmos" pelos diretórios
 ls ../../../home/rick/, podemos ver o arquivo "second ingredients"
-less ../../../home/rick/second\ingredient, iremos conseguir o segundo ingrediente 
+less /home/rick/second\ ingredients, iremos conseguir o segundo ingrediente 
+sudo ls /root -al
+sudo less /root/3rd.txt
+e assim finalizamos o ctf pickle rick
 
 
  
