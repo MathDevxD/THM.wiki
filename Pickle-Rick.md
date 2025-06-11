@@ -29,7 +29,27 @@ para o proximo passo vamos usar o dirb para achar diretórios na pagina (dirb <u
 
 analisando o diretório robots.txt temos: Wubbalubbadubdub
 
-agora iremos o nikto para analisar alguma vulnerabilidade.
+agora iremos utilizar o nikto para analisar alguma vulnerabilidade.
+
+![image](https://github.com/user-attachments/assets/8bd2a205-4eab-49ec-816b-ea1d03175d57)
+
+descobrimos um diretório chamado "login.php"
+
+vamos colocar os dados que encontramos 
+![image](https://github.com/user-attachments/assets/2fd2e8dd-642e-4bc2-ae22-8e216004cc26)
+
+conseguimos acesso ao painel de comandos 
+![image](https://github.com/user-attachments/assets/76d6a3bc-5279-4369-8b4a-32e6fd6ef3bc)
+dando o comando "ls" podemos ver que temos um arquivo chamado "Sup3rS3cretPickl3Ingred.txt", porem não conseguimos usar o comando cat para ler, entretando se usarmos o less conseguimos ler normalmente
+less Sup3rS3cretPickl3Ingred.txt
 
 
 
+![image](https://github.com/user-attachments/assets/151732cd-7551-46e2-a192-cac7b7d4e64c)
+
+com o ls ../../../ para "navegarmos" pelos diretórios
+ls ../../../home/rick/, podemos ver o arquivo "second ingredients"
+less ../../../home/rick/second\ingredient, iremos conseguir o segundo ingrediente 
+
+
+ 
